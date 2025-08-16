@@ -1,0 +1,9 @@
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:Mathijs995/overemployed-frontend.git
+[submodule "agent-starter-python"]
+	path = agent-starter-python
+	url = git@github.com:Mathijs995/overemployed-agent.git
+[submodule "glow-prompt-nexus"]
+	path = glow-prompt-nexus
+	url = git@github.com:jakelumeo/glow-prompt-nexus.git
